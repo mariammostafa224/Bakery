@@ -1,42 +1,33 @@
-Bakery Website
+# 🥐 Bakery Website
 
 A responsive bakery website built using HTML5 and CSS3, showcasing a clean layout and a welcoming design for a bakery business.
 
-🌐 [Live Demo](https://mariammostafa55.github.io/Bakery/)
+## 🌐 Live Demo
 
+[View Live Website](https://mariammostafa55.github.io/Bakery/)
 
-✨ Features
+## ✨ Features
 
-Home Section: Welcoming hero section with navigation and call-to-action buttons.
+- **Home Section:** Welcoming hero section with navigation and call-to-action buttons.
+- **About Section:** Introduction to the bakery and its values.
+- **Our Baking:** Product showcase featuring breads, bagels, and cookies.
+- **Order Section:** Frontend order form with customer information fields.
+- **Location Section:** Embedded Google Maps.
+- **Contact Section:** Contact information and social media icons.
+- **Responsive Design:** Layout adjustments for desktop, tablet, and mobile screens.
+- **Interactive Elements:** Hover effects and responsive navigation menu.
 
-About Section: Introduction to the bakery and its values.
+## 🛠️ Technologies Used
 
-Our Baking: Product showcase featuring breads, bagels, and cookies.
+- HTML5
+- CSS3
+- CSS Media Queries
+- Font Awesome
+- Google Fonts
 
-Order Section: Frontend order form with customer information fields.
+## 📁 Project Structure
 
-Location Section: Embedded Google Maps.
-
-Contact Section: Contact information and social media icons.
-
-Responsive Design: Layout adjustments for desktop, tablet, and mobile screens.
-
-Interactive Elements: Hover effects and responsive navigation menu.
-
-🛠️ Technologies Used
-
-HTML5
-
-CSS3
-
-CSS Media Queries
-
-Font Awesome
-
-Google Fonts
-
-📁 Project Structure
-
+```text
 Bakery/
 ├── css/
 │   ├── all.min.css
@@ -44,21 +35,25 @@ Bakery/
 ├── img/
 ├── webfonts/
 └── index.html
+```
 
-🚀 Getting Started
+## 🚀 Getting Started
 
-Clone the repository:
+1. Clone the repository:
 
-git clone https://github.com/MariamMostafa55/Bakery.git
+   ```bash
+   git clone https://github.com/MariamMostafa55/Bakery.git
+   ```
 
-Open the project folder.
+2. Open the project folder.
+3. Run `index.html` in your browser.
 
-Run index.html in your browser.
+## 👩‍💻 Author
 
-👩‍💻 Author
+**Mariam Mostafa**
 
-Mariam Mostafa
+[GitHub Profile](https://github.com/MariamMostafa55)
 
-GitHub Profile
+---
 
 ⭐ If you like this project, feel free to star the repository!
