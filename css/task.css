@@ -1,0 +1,685 @@
+/*========rester==========*/
+*{                      
+   padding: 0;
+   margin: 0;
+   list-style: none;          
+   text-decoration: none;    
+   box-sizing: border-box;
+   font-family: "Playwrite NZ", cursive;
+ 
+}
+.clr{
+   clear:both;
+}
+
+.container{                              
+width:90%;
+   margin:auto;
+}
+/*======================home=============================*/
+#Home{
+    background-image: url(../img/back.jpg);
+    height:100vh;
+    background-size: 100% 100%;
+    background-position: center center;
+    
+}
+#Home .layer{                       
+   background-color: rgba(0, 0, 0, 0.13);
+   height: 100%;
+
+}
+.navbar{
+   width: 80%;
+   margin: auto;
+   border-bottom: 1px solid #fff;
+   padding: 7px 0;
+   position: relative;
+}
+.logo img{
+   width: 50%;
+}
+
+.navbar .logo {
+   width: 20%;
+   float: left;
+}
+
+.navbar .nav-menu{
+  float: right;
+  width: 70%;
+}
+
+.nav-menu li{
+   display: inline-block;
+}
+
+.navbar a {
+color: #fff;
+padding: 0px 18px;
+font-size: 12px;
+font-weight: bold;
+}
+
+
+.navbar input{
+   display: none;
+}
+.navbar label{
+   color: #fff;
+   font-size: 24px;
+   cursor: pointer;
+   float: right;
+   display: none;
+}
+
+/*=========================home-cap=========================*/
+.home-area{
+   text-align: center;
+    padding-top: 100px;
+    margin-top: 70px;
+}
+
+ .caption h1{
+    color:rgb(228, 220, 220);
+   
+ }
+ .caption h2{
+    font-size: 40px;
+    color: #fff;
+ }
+ .caption p{
+    color:rgb(228, 219, 219);
+ }
+ 
+ .btn-brown {
+   position: relative;
+   display: inline-block;
+   margin: 15px;
+   padding: 10px 20px;
+   text-align: center;
+   font-size: 18px;
+   letter-spacing: 1px;
+   text-decoration: none;
+   color: #fff;
+   background:#8e7754;
+   cursor: pointer;
+   transition: ease-out 0.5s;
+   border: 2px solid #8e7754;
+   border-radius: 10px;
+   box-shadow: inset 0 0 0 0 #8e7754;
+ }
+ 
+ .btn-brown:hover {
+   color: #8e7754;
+   box-shadow: inset 0 -100px 0 0 #fff;
+   border: none;
+  
+ }
+ 
+ .btn-brown:active {
+   transform: scale(0.9);
+ }
+
+
+ .btn-white {
+   position: relative;
+   display: inline-block;
+   margin: 15px;
+   padding: 10px 20px;
+   text-align: center;
+   font-size: 18px;
+   letter-spacing: 1px;
+   text-decoration: none;
+   color: #fff;
+   background:transparent;
+   cursor: pointer;
+   transition: ease-out 0.5s;
+   border: 2px solid #fff;
+   border-radius: 10px;
+   box-shadow: inset 0 0 0 0 #fff;
+ }
+ 
+ .btn-white:hover {
+   color: white;
+   box-shadow: inset 0 -100px 0 0 #8e7754;
+   border: none;
+  text-decoration: none;
+ }
+ 
+ .btn-white:active {
+   transform: scale(0.9);
+ }
+
+/* ========================================About==============================*/
+ .fyno , .who{
+    width:49%;                           
+    display: inline-block;
+    vertical-align: top;                
+ }
+
+ .fyno img{
+   width:90%;                           
+   float:40px ;
+   margin: 40px 0;
+   border: 1px solid transparent;
+   border-radius: 10px;
+   transition: transform 1s;
+ }
+
+ .fyno img:hover{
+   transform: scale(.9);
+ }
+
+.who{
+    padding-top:50px;
+}
+.who-info{
+   text-align: center;
+}
+
+.who h2{
+    padding-bottom:20px;
+ }  
+ 
+.col{
+   margin-top: 20px;
+}
+ .who p{
+   color:rgb(95, 88, 88)} 
+   
+.col span{
+   font-size:15px;
+   color:rgb(95, 88, 88);
+   margin-left: 5px;
+} 
+
+.col li{
+   padding: 5px;
+}
+
+.col i{
+   vertical-align: middle;
+   font-size: 15px;
+   padding: 10px;
+   color: #fff;
+   background-color: #8e7754;
+   border: 1px solid transparent;
+   border-radius: 50%;
+}
+/*==============================OUR backing==========================================*/
+#Ourbacking{
+   padding: 20px 0;
+}
+
+#Ourbacking{
+   text-align: center;
+}
+
+.item{
+   width:25%;                                
+   padding:0px 20px;
+}
+
+.itemsParent{
+   display: flex;
+   justify-content: space-evenly;
+}
+   .item img{
+      width:100%;
+      border: 1px solid transparent;
+      border-radius: 10px;
+      transition:transform 1s;
+   }
+   .item img:hover{
+      transform: scale(1.1);
+   }
+   #Ourbacking h5{
+      font-size: 20px;
+      margin-bottom: 20px;
+   }
+   #Ourbacking p{
+      color: rgb(128, 128, 128);
+      margin-bottom: 20px;
+   }
+   
+   .item h6{
+      padding-top: 15px;
+      font-size: 20px;
+   }
+   .item p{
+      font-size:15px;
+      color: rgb(128, 128, 128);
+      margin-bottom: 20px;
+      padding: 10px;
+   }
+
+/*================================Order Now=========================*/
+#OrderNow{
+   background-color: rgb(248, 248,248);
+   padding: 50px 0;
+}
+
+#OrderNow h3{
+   text-align: center;
+   font-size: 25px;
+}
+
+.order{
+   display: flex;
+   justify-content: space-evenly;
+}
+.order .order-img{
+   width: 30%;
+}
+
+.order-img img{
+   width:90%;
+   border: 1px solid transparent ;
+   border-radius: 30px;
+   transition: transform 1s;
+}
+
+.order-img img:hover{
+   transform: scale(.9);
+}
+.order .order-form{
+   width: 40%;
+}
+
+.order-form input,textarea{
+   background-color: #d4d4d3;
+   padding: 10px;
+   margin: 10px;
+   border: transparent;
+   border-radius: 5px;
+}
+.order-form button{
+   background-color: #8e7754;
+   color: white;
+   margin: 10px ;
+   padding: 10px;
+   border: 1px solid transparent;
+   border-radius: 5px;
+}
+/*=============================OUR-Location==============================*/
+   #OurLocation{
+      padding: 20px 0;
+   }
+   .map{
+    
+     width:50%;
+     float:right;
+   }
+   .map iframe{  
+      padding:10px 50px;
+   }
+   
+   .map-info{
+      width:50%;
+      float: left;
+      
+   }
+   .tittl{
+      text-align: center;
+    margin-top: 100px;
+      font-size: 18px;
+   }
+   .pag{
+      font-size: 20px;
+      font-weight: bold;
+      padding: 20px 0;
+      color: black;
+   }
+   .map-info h9{
+      font-size: 30px;
+      font-weight: bold;
+      color: black;
+      }
+   
+   .map-info{
+      font-size: 20px;
+      color:gray;
+
+
+   }
+   .our details span{
+
+    font-size: 40px;
+   }
+   
+   
+   
+   /*==================================contact========================================*/
+
+   #Contact{
+      padding: 30px ;
+      background-color: rgb(64, 61, 56);
+      color: #aaa;
+      overflow: hidden;
+   }
+
+   .colum{
+      width: 28%;
+      float: left;
+      margin-left: 40px;
+   }
+
+   #Contact h6{
+         padding: 30px;
+         font-size: 15px;
+         color: #fff;
+      }
+
+      #Contact p{
+         padding: 10px 20px;
+      }
+
+      .colum li{
+         border-bottom: 1px solid rgb(167, 166, 166);
+      }
+
+   /*========================================footer=====================================*/
+   .footer{
+      padding: 10px 0;
+   }
+
+   .conters{
+      text-align: center;
+   }
+
+   .conters p{
+      font-size: 10px;
+      color:black;
+      padding:20px 0;
+   }
+
+.icons{
+   margin: auto;
+   width: 30%;
+}
+
+.icons i{
+   margin: 5px;
+   font-size: 25px;
+   color: #8e7754;
+}
+
+.upper{
+   width: 30%;
+   margin: auto;
+}
+.upper img{
+   width: 100%;
+}
+
+
+/* ================================== Media Queries ========================================= */
+
+/*============== Large Screens and Laptops (1200px to 991px) =================*/
+@media screen and (max-width:1200px) and (min-width:991px){
+    .container{
+        width: 95%;
+    }
+    
+    .fyno, .who {
+        width: 49%;
+    }
+    
+    .item {
+        width: 30%;
+        padding: 0px 15px;
+    }
+    
+    .order-img, .order-form {
+        width: 45%;
+    }
+    
+    .map-info, .map {
+        width: 50%;
+    }
+    
+    .map iframe {
+        padding: 10px 50px;
+    }
+    
+    .colum {
+        width: 30%;
+        margin-left: 20px;
+    }
+}
+
+/*=========== Tablets and Medium Screens (990px to 700px)================ */
+@media screen and (max-width:990px) and (min-width:700px){
+    .container{
+        width: 95%;
+    }
+    
+    .home-area {
+        padding-top: 70px;
+        margin-top: 50px;
+    }
+    
+    .fyno, .who {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    
+    .fyno img {
+        width: 70%;
+    }
+    
+    .itemsParent {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .item {
+        width: 60%;
+        margin-bottom: 30px;
+        padding: 0px 20px;
+    }
+    
+    .order {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .order-img, .order-form {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+    
+    .order-img img {
+        width: 100%;
+    }
+    
+    .map-info, .map {
+        width: 100%;
+        float: none;
+        text-align: center;
+    }
+    
+    .map iframe {
+        width: 90%;
+        padding: 10px 0;
+    }
+    
+    .tittl {
+        margin-top: 50px;
+    }
+    
+    .colum {
+        width: 100%;
+        margin-left: 0;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    
+    .icons {
+        width: 50%;
+    }
+}
+
+/* ========== Responsive Media Queries ========== */
+
+@media (max-width: 1199.98px) {
+   .navbar label {
+      display: block;
+   }
+
+   .navbar .nav-menu {
+      float: unset;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      height: 0;
+      text-align: center;
+      overflow: hidden;
+      transition: 1s;
+   }
+
+   .navbar #menu:checked ~ .nav-menu {
+      height: 100vh;
+   }
+
+   .navbar li {
+      display: block;
+   }
+
+   .navbar li a {
+      display: block;
+      margin: 10px 0;
+      padding: 10px 0;
+      background-color: rgb(126, 111, 111);
+   }
+
+   .navbar .logo{
+      min-width: 30%;
+   }
+
+
+    .container {
+        width: 95%;
+    }
+    .item {
+        width: 30%;
+    }
+    .order-img, .order-form {
+        width: 45%;
+    }
+    .map-info, .map {
+        width: 50%;
+    }
+    .map iframe {
+        padding: 10px 50px;
+    }
+    .colum {
+        width: 30%;
+        margin-left: 20px;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .fyno, .who {
+        width: 100%;
+        text-align: center;
+    }
+    .who {
+        margin-bottom: 40px;
+    }
+    .fyno img {
+        width: 80%;
+    }
+    .itemsParent {
+        flex-direction: column;
+        align-items: center;
+    }
+    .item {
+        width: 60%;
+        margin-bottom: 30px;
+    }
+    .order {
+        flex-direction: column;
+        align-items: center;
+    }
+    .order-img, .order-form {
+        width: 80%;
+    }
+    .map-info, .map {
+        width: 100%;
+        float: none;
+        text-align: center;
+    }
+    .map iframe {
+        width: 90%;
+        padding: 10px 0;
+    }
+    .colum {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    .icons {
+        width: 50%;
+    }
+}
+
+@media (max-width: 767.98px) {
+       .navbar .logo{
+      min-width: 40%;
+   }
+
+    .item {
+        width: 80%;
+    }
+
+    .order-form input, .order-form textarea, .order-form button {
+        width: 90%;
+    }
+    .map iframe {
+        width: 100%;
+    }
+    .icons {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 575.98px) {
+       .navbar .logo{
+      width: 60%;
+   }
+
+    .item, .colum, .order-img, .order-form, .map-info, .map {
+        width: 100% !important;
+    }
+    .order-form input, .order-form textarea, .order-form button {
+        font-size: 14px;
+        padding: 10px;
+    }
+    .caption h1 {
+        font-size: 20px;
+    }
+    .caption h2 {
+        font-size: 28px;
+    }
+    .caption p {
+        font-size: 14px;
+        padding: 0 20px;
+    }
+    .btn-brown, .btn-white {
+        font-size: 14px;
+        padding: 12px 15px;
+    }
+    .conters p {
+        font-size: 12px;
+    }
+    .icons i {
+        font-size: 24px;
+    }
+}
